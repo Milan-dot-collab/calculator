@@ -1,4 +1,6 @@
-       body{
+
+    
+        body{
             position: relative;
             margin-left: 25%;
             margin-top: 5%;
@@ -7,7 +9,6 @@
         }
         .container{
             width:100% ;
-            margin-right: 20%;
             width: 100vh;
             background: #e3f9ff;
             display: flex;
